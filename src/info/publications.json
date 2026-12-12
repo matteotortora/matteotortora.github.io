@@ -63,13 +63,13 @@
     "id": "ndvi-forecasting-2026",
     "title": "Probabilistic NDVI Forecasting from Sparse Satellite Time Series and Weather Covariates",
     "authors": "Irene Iele, Giulia Romoli, Daniele Molino, Elena Mulero Ayllón, Filippo Ruffini, Paolo Soda, Matteo Tortora",
-    "venue": "ISSA Workshop · IEEE AVSS",
+    "venue": "IEEE AVSS · ISSA Workshop, pp. 1–6",
     "year": 2026,
-    "status": "accepted",
+    "status": "published",
     "links": [
       {
-        "label": "Preprint",
-        "url": "https://arxiv.org/abs/2602.17683"
+        "label": "Paper",
+        "url": "https://doi.org/10.1109/AVSS69871.2026.11814744"
       },
       {
         "label": "Code",
@@ -174,10 +174,6 @@
       {
         "label": "Paper",
         "url": "https://doi.org/10.1109/CBMS69103.2026.00041"
-      },
-      {
-        "label": "Preprint",
-        "url": "https://arxiv.org/abs/2603.08072"
       }
     ],
     "image": "hybrid-quantum-forecasting",
