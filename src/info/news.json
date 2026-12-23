@@ -18,6 +18,25 @@
     ]
   },
   {
+    "id": "esa-blue-economy-2027-poster",
+    "date": "2026-12",
+    "emoji": "🌊",
+    "content": [
+      "Our contribution ",
+      {
+        "text": "Probabilistic Coastal Chlorophyll-a Forecasting from Sparse Satellite Observations: Towards Reliable Aquaculture Monitoring",
+        "url": "https://www.conftool.pro/eo4blueeconomy27/index.php?form_date=2027-02-02&form_session=192&mode=table&page=browseSessions",
+        "italic": true
+      },
+      " has been accepted for a poster presentation at ",
+      {
+        "text": "ESA’s EO for a Sustainable Blue Economy User Consultation Meeting",
+        "url": "https://eo4blueeconomy27.esa.int/"
+      },
+      " (ESA-ESRIN, Frascati, 1–4 February 2027)."
+    ]
+  },
+  {
     "id": "bibm-2026-two-papers",
     "date": "2026-11",
     "emoji": "⚛️",
