@@ -46,6 +46,14 @@
         },
         {
           "role": "Organizer",
+          "name": "Artificial Intelligence for Interconnected Health Challenges (AI4OneHealth)",
+          "context": "Special Track, IEEE CBMS",
+          "years": "2027",
+          "url": "https://sites.google.com/view/ai4onehealth-cbmsspecialtrack",
+          "italic": true
+        },
+        {
+          "role": "Organizer",
           "name": "AI² in Healthcare: Artificial Intelligence Empowering Augmented Intelligence (AI²Health)",
           "context": "Special Session, CIBB",
           "years": "2026",
