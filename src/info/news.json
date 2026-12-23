@@ -1,5 +1,24 @@
 [
   {
+    "id": "ai4onehealth-cbms-2027",
+    "date": "2026-12",
+    "emoji": "🌱",
+    "content": [
+      "Our special track ",
+      {
+        "text": "AI4OneHealth — Artificial Intelligence for Interconnected Health Challenges",
+        "url": "https://sites.google.com/view/ai4onehealth-cbmsspecialtrack",
+        "italic": true
+      },
+      " will take place at ",
+      {
+        "text": "IEEE CBMS 2027",
+        "url": "https://2027.cbms-conference.org/"
+      },
+      " in Rome (23–25 June 2027). Join us!"
+    ]
+  },
+  {
     "id": "preview-cvpr-2027-accepted",
     "date": "2026-12",
     "emoji": "🌍",
