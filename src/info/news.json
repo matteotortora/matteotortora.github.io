@@ -1,5 +1,23 @@
 [
   {
+    "id": "preview-cvpr-2027-accepted",
+    "date": "2026-12",
+    "emoji": "🌍",
+    "content": [
+      "Our workshop ",
+      {
+        "text": "PREVIEW — Predictive Vision for a Changing Earth",
+        "italic": true
+      },
+      " has been accepted at ",
+      {
+        "text": "CVPR 2027",
+        "url": "https://cvpr.thecvf.com/Conferences/2027"
+      },
+      ". I am the lead organizer of this workshop on geospatial forecasting, uncertainty, and generalization."
+    ]
+  },
+  {
     "id": "bibm-2026-two-papers",
     "date": "2026-11",
     "emoji": "⚛️",
