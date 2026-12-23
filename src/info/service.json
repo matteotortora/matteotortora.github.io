@@ -37,6 +37,14 @@
       "title": "Workshop and Special Session Organization",
       "items": [
         {
+          "role": "Lead Organizer",
+          "name": "Predictive Vision for a Changing Earth (PREVIEW)",
+          "context": "Workshop, CVPR",
+          "years": "2027",
+          "url": "https://cvpr.thecvf.com/Conferences/2027",
+          "italic": true
+        },
+        {
           "role": "Organizer",
           "name": "AI² in Healthcare: Artificial Intelligence Empowering Augmented Intelligence (AI²Health)",
           "context": "Special Session, CIBB",
